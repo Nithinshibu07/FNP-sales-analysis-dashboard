@@ -4,12 +4,6 @@ An interactive **Excel dashboard** analysing sales performance for **FNP (Ferns 
 
 ---
 
-## 📊 Dashboard Preview
-
-![FNP Sales Analysis Dashboard](./dashboard-preview.png)
-
----
-
 ## 🔢 Key Metrics
 
 | Metric | Value |
@@ -26,7 +20,7 @@ An interactive **Excel dashboard** analysing sales performance for **FNP (Ferns 
 ```
 fnp-sales-analysis/
 ├── fnp_sales_analysis.xlsx    # Main Excel file (data + dashboard)
-├── assets/
+├── Dashboard/
 │   └── dashboard-preview.png  # Dashboard screenshot
 └── README.md
 ```
@@ -83,6 +77,4 @@ The dashboard contains **6 interactive charts** and **3 slicers** built entirely
 
 ---
 
-## 📬 Contact
 
-Feel free to open an issue or reach out if you have any questions or suggestions about this project.
